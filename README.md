@@ -1,7 +1,7 @@
 # Sunanditha B S
 
 **Software engineer: backend, systems, and security.**
-Final-year B.E. Information Science & Engineering, RNSIT Bengaluru (graduating May 2027). Open to SWE, backend, security and DevOps internships, Jan to Jun 2027.
+Final-year B.E. Information Science & Engineering, RNSIT Bengaluru (graduating May 2027). Open to paid internships, Jan to Jun 2027.
 
 [Portfolio](https://sunanditha-archive.netlify.app) · [LinkedIn](https://linkedin.com/in/sunanditha-b-s)
 
